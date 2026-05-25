@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- RECURSOS GLOBALE !-->
+
+    <string name="app_name">Rezventix</string>
+    <string name="logo_app">logo_app</string>
+    <string name="ic_Notificaciones">Notificaciones</string>
+    <string name="ic_buscar">Buscardor\n</string>
+    <string name="ic_perfil">Perfil\n</string>
+    <string name="bt_inicio">Inicio</string>
+    <string name="bt_reservas">Mis Reservas</string>
+    <string name="bt_calendario">Calendario</string>
+    <string name="menu_dos_proximos">Próximos</string>
+    <string name="menu_dos_completos">Completados</string>
+    <string name="menu_dos_cancelados">Cancelados</string>
+    <string name="nombre_perfil_usuario">JD</string>
+    <string name="menu_superior_inicio">Inicio</string>
+    <string name="menu_superior_reservas">Mis Reservas</string>
+    <string name="menu_superior_calendario">Calendario</string>
+
+    <!-- RECURSES INTERFACE INICIO -->
+    <string name="anuncio_banner_inicio">Descubre Eventos Increíbles. Reserva tus entradas para los mejores eventos de esta temporada.</string>
+    <string name="anuncio_banner_inicio2">Reserva tus entradas para los mejores eventos de la temporada</string>
+    <string name="boton_banner_inicio">Explorar </string>
+
+    <!-- RECURSES INTERFACE RESERVAS -->
+
+    <!-- RECURSES EVENTO UNO -->
+    <string name="evento_uno_res">Evento festival</string>
+    <string name="titulo_eve1_res">Festival de Música Verano 2026</string>
+    <string name="fecha_eve1_res">15 Jun 2026 • 7:00 PM</string>
+    <string name="lugar_eve1_res">Estadio Nacional</string>
+    <string name="entradas_eve1_res">2 entradas</string>
+    <string name="estado_eve1_res">Confirmada</string>
+    <string name="precio_eve1_res">$170.00</string>
+
+    <!-- RECURSES EVENTO DOS -->
+    <string name="evento_dos_res">Evento Mundial</string>
+    <string name="titulo_eve2_res">Copa Mundial de Futbol 2026</string>
+    <string name="fecha_eve2_res">15 Jun 2026 • 7:00 PM</string>
+    <string name="lugar_eve2_res">Estadio Nacional</string>
+    <string name="entradas_eve2_res">entradas</string>
+    <string name="estado_eve2_res">Pendiente</string>
+    <string name="precio_eve2_res">$170.00</string>
+
+    <!-- RECURSES EVENTO TRES -->
+    <string name="evento_tres_res">Conciert Internacional</string>
+    <string name="titulo_eve3_res">Copa Mundial de Futbol 2026</string>
+    <string name="fecha_eve3_res">5 Jun 2026 • 7:00 PM</string>
+    <string name="lugar_eve3_res">New York</string>
+    <string name="entradas_eve3_res">entradas</string>
+    <string name="estado_eve3_res">Pendiente</string>
+    <string name="precio_eve3_res">$170.00</string>
+
+
+    <!-- RECURSES EVENTO CUATRO -->
+    <string name="evento_cuatro_res">Conciert Internacional</string>
+    <string name="titulo_eve4_res">Copa Mundial de Futbol 2026</string>
+    <string name="fecha_eve4_res">5 Jun 2026 • 7:00 PM</string>
+    <string name="lugar_eve4_res">New York</string>
+    <string name="entradas_eve4_res">entradas</string>
+    <string name="estado_eve4_res">Pendiente</string>
+    <string name="precio_eve4_res">$170.00</string>
+
+
+
+
+</resources>

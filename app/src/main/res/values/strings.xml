@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <string name="app_name">Rezventix</string>
+    <string name="logo_app">logo_app</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="anuncio_inicio">Reserva espacios y vive experiencias increíbles fácilmente.</string>
+    <string name="bienvenida_app">Descubre una nueva forma de gestionar tus reservas con Rezventix.</string>
+
+    <!-- Iconos accesibilidad globales -->
+    <string name="ic_buscar">Buscador</string>
+    <string name="ic_Notificaciones">Notificaciones</string>
+    <string name="ic_perfil">Perfil</string>
+    <string name="ic_favorito">Guardar en favoritos</string>
+    <string name="ic_fecha">Fecha del evento</string>
+    <string name="ic_ubicacion">Ubicación del evento</string>
+    <string name="ic_hora">Hora del evento</string>
+    <string name="ic_flecha_evento">Ver detalle del evento</string>
+    <string name="ic_contraseña">Contraseña</string>
+    <string name="cd_imagen_evento">Imagen del evento</string>
+    <string name="imagen_producto">Imagen producto</string>
+
+    <!-- Navegación superior (Toolbar) -->
+    <string name="menu_superior_inicio">Inicio</string>
+    <string name="menu_superior_reservas">Mis Reservas</string>
+    <string name="menu_superior_calendario">Calendario</string>
+
+    <!-- Bottom Navigation -->
+    <string name="bt_inicio">Inicio</string>
+    <string name="bt_reservas">Mis Reservas</string>
+    <string name="bt_calendario">Calendario</string>
+    <string name="bt_perfil">Perfil</string>
+    <string name="botton_carrito_nav">Carrito</string>
+    <string name="botton_perfil_nav">Perfil</string>
+    <string name="botton_reservas_nav">Mis Reservas</string>
+
+    <!-- Avatar y notificaciones -->
+    <string name="nombre_perfil_usuario">JD</string>
+    <string name="numero_notificaciones">3</string>
+
+
+    <!-- ================================================ -->
+    <!-- LOGIN                                            -->
+    <!-- ================================================ -->
+
+    <string name="login_titulo">Iniciar Sesión</string>
+    <string name="login_subtitulo">Accede a tu cuenta para continuar</string>
+    <string name="login_label_correo">Correo electrónico</string>
+    <string name="login_hint_correo">ejemplo@correo.com</string>
+    <string name="login_label_contrasena">Contraseña</string>
+    <string name="login_hint_contrasena">••••••••</string>
+    <string name="login_olvide_contrasena">¿Olvidaste tu contraseña?</string>
+    <string name="login_btn_ingresar">Ingresar</string>
+    <string name="login_o_continua">O continúa con</string>
+    <string name="login_btn_google">Continuar con Google</string>
+    <string name="login_no_cuenta">¿No tienes cuenta?</string>
+    <string name="login_registrarse">Regístrate</string>
+    <string name="google">Google</string>
+    <string name="ingresar">INGRESAR</string>
+    <string name="inicias_sesion">Inicias Sesion</string>
+    <string name="iniciar_sesi">Iniciar Sesión</string>
+    <string name="recuperar_contra">Recuperar contraseña</string>
+    <string name="contrase">Contraseña</string>
+    <string name="campo_contr">Contraseña</string>
+
+
+    <!-- ================================================ -->
+    <!-- REGISTRO                                         -->
+    <!-- ================================================ -->
+
+    <string name="registro_titulo">Crear cuenta</string>
+    <string name="registro_subtitulo">Regístrate para comenzar</string>
+    <string name="registro_label_nombre">Nombre completo</string>
+    <string name="registro_hint_nombre">Tu nombre</string>
+    <string name="registro_label_correo">Correo electrónico</string>
+    <string name="registro_hint_correo">ejemplo@correo.com</string>
+    <string name="registro_label_contrasena">Contraseña</string>
+    <string name="registro_hint_contrasena">Mínimo 6 caracteres</string>
+    <string name="registro_label_confirmar">Confirmar contraseña</string>
+    <string name="registro_hint_confirmar">Repite tu contraseña</string>
+    <string name="registro_btn_registrar">Registrarse</string>
+    <string name="registro_ya_cuenta">¿Ya tienes cuenta?</string>
+    <string name="registro_iniciar_sesion">Inicia sesión</string>
+    <string name="registrarse">Registrate</string>
+
+    <!-- Validaciones -->
+    <string name="registro_error_campos">Por favor completa todos los campos</string>
+    <string name="registro_error_contrasenas">Las contraseñas no coinciden</string>
+    <string name="registro_error_longitud">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="registro_exito">¡Cuenta creada correctamente!</string>
+
+
+    <!-- ================================================ -->
+    <!-- INTERFAZ 1 - Inicio                              -->
+    <!-- ================================================ -->
+
+    <!-- Banner -->
+    <string name="anuncio_banner_inicio">Descubre Eventos Increíbles. Reserva tus entradas para los mejores eventos de esta temporada.</string>
+    <string name="anuncio_banner_inicio2">Reserva tus entradas para los mejores eventos de la temporada</string>
+    <string name="boton_banner_inicio">Explorar Eventos</string>
+
+    <!-- Categorías -->
+    <string name="categorias">Categorías</string>
+    <string name="categorias_todos">Todos</string>
+    <string name="categoria_musica">Música</string>
+    <string name="categoria_deportes">Deportes</string>
+    <string name="categoria_teatro">Teatro</string>
+    <string name="categoria_concierto">Concierto</string>
+    <string name="categoria_product_adapter">Musica</string>
+
+    <!-- Eventos destacados -->
+    <string name="eventos_destacados">Eventos Destacados</string>
+    <string name="eventos_desatacados">Eventos Desatacados</string>
+    <string name="ver_todos">Ver todos</string>
+    <string name="title_activity_product">ProductActivity</string>
+    <string name="nombre_del_producto">Nombre del producto</string>
+    <string name="descripci_n_corta">Descripción corta</string>
+
+    <!-- Card evento destacado -->
+    <string name="evento_titulo">Festival de Música Verano 2026</string>
+    <string name="evento_fecha">15 Jun 2026</string>
+    <string name="evento_lugar">Estadio Nacional</string>
+    <string name="evento_rating">4.8</string>
+    <string name="evento_precio">$85.00</string>
+    <string name="btn_reservar">Reservar Ahora</string>
+
+
+    <!-- ================================================ -->
+    <!-- INTERFAZ 2 - Mis Reservas                        -->
+    <!-- ================================================ -->
+
+    <!-- Tabs internos -->
+    <string name="menu_dos_proximos">Próximos</string>
+    <string name="menu_dos_completos">Completados</string>
+    <string name="menu_dos_cancelados">Cancelados</string>
+
+    <!-- Estados de reserva -->
+    <string name="estado_confirmada">Confirmada</string>
+    <string name="estado_pendiente">Pendiente</string>
+    <string name="estado_cancelada">Cancelada</string>
+    <string name="label_total">Total:</string>
+
+    <!-- Soporte -->
+    <string name="soporte_texto">¿Necesitas ayuda con tu reserva?</string>
+    <string name="btn_soporte">Contactar Soporte</string>
+
+    <!-- Reserva 1 -->
+    <string name="cd_evento_uno">Imagen evento Festival</string>
+    <string name="titulo_eve1_res">Festival de Música 2026</string>
+    <string name="fecha_eve1_res">15 Jun 2026 • 7:00 PM</string>
+    <string name="lugar_eve1_res">Estadio Nacional</string>
+    <string name="entradas_eve1_res">2 Entradas</string>
+    <string name="estado_eve1_res">Confirmada</string>
+    <string name="precio_eve1_res">Total: $170.00</string>
+
+    <!-- Reserva 2 -->
+    <string name="cd_evento_dos">Imagen evento Mundial</string>
+    <string name="titulo_eve2_res">Copa Mundial de Fútbol 2026</string>
+    <string name="fecha_eve2_res">15 Jun 2026 • 7:00 PM</string>
+    <string name="lugar_eve2_res">Estadio Nacional</string>
+    <string name="entradas_eve2_res">1 Entrada</string>
+    <string name="estado_eve2_res">Pendiente</string>
+    <string name="precio_eve2_res">Total: $170.00</string>
+
+    <!-- Reserva 3 -->
+    <string name="cd_evento_tres">Imagen evento Concierto</string>
+    <string name="titulo_eve3_res">Concierto Internacional 2026</string>
+    <string name="fecha_eve3_res">5 Jun 2026 • 7:00 PM</string>
+    <string name="lugar_eve3_res">New York</string>
+    <string name="entradas_eve3_res">2 Entradas</string>
+    <string name="estado_eve3_res">Pendiente</string>
+    <string name="precio_eve3_res">Total: $170.00</string>
+
+    <!-- Reserva 4 -->
+    <string name="cd_evento_cuatro">Imagen evento Cuatro</string>
+    <string name="titulo_eve4_res">Copa Mundial de Fútbol 2026</string>
+    <string name="fecha_eve4_res">5 Jun 2026 • 7:00 PM</string>
+    <string name="lugar_eve4_res">New York</string>
+    <string name="entradas_eve4_res">2 Entradas</string>
+    <string name="estado_eve4_res">Pendiente</string>
+    <string name="precio_eve4_res">Total: $170.00</string>
+
+
+    <!-- ================================================ -->
+    <!-- INTERFAZ 3 - Calendario                          -->
+    <!-- ================================================ -->
+
+    <!-- Encabezado -->
+    <string name="cal_mes_actual">Junio 2026</string>
+    <string name="cal_mes_anterior">Mes anterior</string>
+    <string name="cal_mes_siguiente">Mes siguiente</string>
+
+    <!-- Días de la semana -->
+    <string name="cal_lun">Lun</string>
+    <string name="cal_mar">Mar</string>
+    <string name="cal_mie">Mié</string>
+    <string name="cal_jue">Jue</string>
+    <string name="cal_vie">Vie</string>
+    <string name="cal_sab">Sáb</string>
+    <string name="cal_dom">Dom</string>
+
+    <!-- Sección eventos -->
+    <string name="cal_proximos_eventos">Próximos eventos</string>
+    <string name="cal_sin_eventos">No hay eventos para este día</string>
+    <string name="cal_ver_todos">Ver todos</string>
+
+    <!-- Evento 1 -->
+    <string name="evento1_dia">15</string>
+    <string name="evento1_mes">JUN</string>
+    <string name="evento1_titulo">Festival de Música Verano 2026</string>
+    <string name="evento1_hora">7:00 PM</string>
+    <string name="evento1_lugar">Estadio Nacional</string>
+    <string name="evento1_categoria">Música</string>
+
+    <!-- Evento 2 -->
+    <string name="evento2_dia">22</string>
+    <string name="evento2_mes">JUL</string>
+    <string name="evento2_titulo">Conferencia Tech Innovation</string>
+    <string name="evento2_hora">9:00 AM</string>
+    <string name="evento2_lugar">Centro de Convenciones</string>
+    <string name="evento2_categoria">Tecnología</string>
+
+    <!-- Evento 3 -->
+    <string name="evento3_dia">30</string>
+    <string name="evento3_mes">JUN</string>
+    <string name="evento3_titulo">Obra de Teatro: El Sueño</string>
+    <string name="evento3_hora">8:00 PM</string>
+    <string name="evento3_lugar">Teatro Municipal</string>
+    <string name="evento3_categoria">Teatro</string>
+
+
+    <!-- ================================================ -->
+    <!-- INTERFAZ 4 - Carrito                             -->
+    <!-- ================================================ -->
+
+    <string name="mi_carrito">Mi carrito</string>
+    <string name="entradas_carrito">3 entradas</string>
+    <string name="precio_por_entrada">Precio por entrada</string>
+    <string name="menos">−</string>
+    <string name="cantidad">1</string>
+    <string name="mas">+</string>
+    <string name="eliminar_evento">Eliminar evento</string>
+    <string name="eliminar">Eliminar</string>
+
+    <!-- Código de descuento -->
+    <string name="c_digo_promo">Código promo</string>
+    <string name="c_digo_de_descuento">Código de descuento</string>
+    <string name="boton_apli_des">Aplicar</string>
+
+    <!-- Resumen del pedido -->
+    <string name="resumen_del_pedido">Resumen del pedido</string>
+    <string name="subtotal_3_entradas">Subtotal (3 entradas)</string>
+    <string name="_325_000">$ 325.000</string>
+    <string name="cargo_por_servicio">Cargo por servicio</string>
+    <string name="_9_750">$ 9.750</string>
+    <string name="descuento_aplicado">Descuento aplicado</string>
+    <string name="_0">- $ 0</string>
+    <string name="total">Total</string>
+    <string name="_334_750">$ 334.750</string>
+    <string name="confirmar_reserva">Confirmar reserva</string>
+
+    <!-- Estado vacío -->
+    <string name="sin_eventos">Sin eventos</string>
+    <string name="no_hay_eventos_en_tu_carrito">No hay eventos en tu carrito</string>
+    <string name="explora_los_eventos_disponibles">Explora los eventos disponibles</string>
+    <string name="inicio_menu">Inicio</string>
+
+</resources>

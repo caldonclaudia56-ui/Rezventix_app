@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_inicio"
+        android:icon="@drawable/ic_home"
+        android:title="@string/inicio_menu" />
+
+    <item
+        android:id="@+id/nav_reservas"
+        android:icon="@drawable/ic_reservas"
+        android:title="@string/botton_reservas_nav" />
+
+    <item
+        android:id="@+id/nav_carrito"
+        android:icon="@drawable/ic_carrito"
+        android:title="@string/botton_carrito_nav" />
+
+    <item
+        android:id="@+id/nav_perfil"
+        android:icon="@drawable/ic_perfil"
+        android:title="@string/botton_perfil_nav" />
+
+</menu>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple">#6200EE</color>
+    <color name="gray">#777777</color>
+    <color name="green">#2EAD4B</color>
+    <color name="red">#FF0000</color>
+    <color name="yellow">#FFEB3B</color>
+    <color name="blue">#2196F3</color>
+    <color name="orange">#FF9800</color>
+    <color name="purple_primary">#6200EE</color>
+    <color name="purple_ripple">#6200EE</color>
+    <color name="white_ripple">#E4FFFFFF</color>
+    <color name="violeta">#7B2CBF</color>
+    <color name="violeta_ripple">#B123CC</color>
+    <color name="gris_claro">#AAAAAA</color>
+    <color name="col_inicio">#F5F5F5</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="color_tex_baner">#E0D7FF</color>
+    <color name="fondo_codigo_descuento">#AAAAAA</color>
+    <color name="verde">#1D9E75</color>
+    <color name="amarilo">#FFA000</color>
+</resources>

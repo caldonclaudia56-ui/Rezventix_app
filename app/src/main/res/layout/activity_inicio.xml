@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".ui.inicio.InicioActivity">
+
+    <!-- LOGO -->
+    <ImageView
+        android:id="@+id/logoSplash"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:contentDescription="@string/app_name"
+        android:scaleType="fitCenter"
+        app:srcCompat="@drawable/logo" />
+
+    <!-- NOMBRE APP -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/app_name"
+        android:textColor="@color/black"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="@string/anuncio_inicio"
+        android:textColor="@color/gray"
+        android:textSize="14sp"
+        android:textStyle="normal"
+        android:maxLines="2"
+        android:ellipsize="end"
+    />
+
+    <Button
+        android:id="@+id/button_ingresar"
+        android:layout_width="150dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/bg_btn_soporte"
+        android:text="@string/ingresar"
+        android:textAllCaps="false"
+        android:textColor="@color/violeta"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:clickable="true"/>
+
+    <!-- REGISTRO -->
+    <TextView
+        android:id="@+id/registro_inicio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:text="@string/registrarse"
+        android:textColor="@color/violeta"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
